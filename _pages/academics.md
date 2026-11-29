@@ -10,6 +10,7 @@ footer_fixed: false
 Selected technical coursework at MIT.
 
 ## Machine learning
+
 {: .border-left .border-primary .pl-3 }
 
 - **6.3900** Introduction to Machine Learning
@@ -19,6 +20,7 @@ Selected technical coursework at MIT.
 - **9.522** Statistical Reinforcement Learning (Graduate)
 
 ## Systems and programming
+
 {: .border-left .border-success .pl-3 }
 
 - **6.1010** Fundamentals of Programming
@@ -31,6 +33,7 @@ Selected technical coursework at MIT.
 - **6.S057** Verified Software Engineering
 
 ## Mathematics
+
 {: .border-left .border-info .pl-3 }
 
 - **18.022** Multivariable Calculus
@@ -40,6 +43,7 @@ Selected technical coursework at MIT.
 - **18.600** Probability and Random Variables
 
 ## Teaching
+
 {: .border-left .border-primary .pl-3 }
 
 - **6.4610** Natural Language Processing — Undergraduate Teaching Assistant (TA)
