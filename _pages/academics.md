@@ -26,6 +26,7 @@ Selected technical coursework at MIT.
 - **6.1210** Introduction to Algorithms
 - **6.1220** Design and Analysis of Algorithms
 - **6.1810** Operating System Engineering
+- **6.1900** Introduction to Low-Level Programming in C and Assembly
 - **6.1910** Computation Structures
 - **6.S057** Verified Software Engineering
 
@@ -37,3 +38,9 @@ Selected technical coursework at MIT.
 - **18.06** Linear Algebra
 - **18.100B** Real Analysis
 - **18.600** Probability and Random Variables
+
+## Teaching
+{: .border-left .border-primary .pl-3 }
+
+- **6.4610** Natural Language Processing — Undergraduate Teaching Assistant (TA)
+- **6.1900** Introduction to Low-Level Programming in C and Assembly — Lab Assistant (LA)
