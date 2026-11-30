@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Alec
 middle_name: 
 last_name: Zhang
-x_username: gnahz0_ # X/Twitter handle for meta tags (no @)
+x_username: aleczhang06 # X/Twitter handle for meta tags (no @)
 contact_note: >
   You can even add a little note about which of these is the best way to reach you.
 description: Alec Zhang studies computer science and math at MIT and is interested in post-training multimodal models.
@@ -17,7 +17,7 @@ keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your o
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🫩 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://gnahz0.github.io # the base hostname & protocol for your site
+url: https://aleczhang06.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
