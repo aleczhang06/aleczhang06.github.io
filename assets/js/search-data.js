@@ -31,6 +31,13 @@ ninja.data = [{
           window.open("mailto:%61%6C%65%63%7A@%6D%69%74.%65%64%75", "_blank");
         },
       },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/gnahz0", "_blank");
+        },
+      },{
         id: 'social-linkedin',
         title: 'LinkedIn',
         section: 'Socials',
