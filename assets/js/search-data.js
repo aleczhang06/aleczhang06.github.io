@@ -49,7 +49,7 @@ ninja.data = [{
         title: 'X',
         section: 'Socials',
         handler: () => {
-          window.open("https://twitter.com/gnahz0_", "_blank");
+          window.open("https://twitter.com/aleczhang06", "_blank");
         },
       },{
       id: 'light-theme',
