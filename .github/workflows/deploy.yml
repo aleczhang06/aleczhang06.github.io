@@ -14,6 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Browsers cache the stylesheet and script for ten minutes. Stamp their
+      # URLs with the commit so a new page never loads an old stylesheet.
+      - name: Version asset URLs
+        run: |
+          v="${GITHUB_SHA::8}"
+          find public -name '*.html' -exec sed -i -E "s#/assets/site\.(css|js)\"#/assets/site.\1?v=$v\"#g" {} +
+          grep -c "site.css?v=$v" public/index.html
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: public
