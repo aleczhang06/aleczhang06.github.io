@@ -115,16 +115,18 @@ h1 {
 
 .nav {
   display: flex;
-  gap: 28px;
-  margin: 0 0 64px;
+  gap: 34px;
+  margin: 0 0 60px;
   padding-right: 56px;
+  font-size: 15px;
+  letter-spacing: 0.1em;
 }
 
 .nav a {
   position: relative;
-  color: var(--mute);
+  color: var(--soft);
   text-decoration: none;
-  padding: 6px 0;
+  padding: 8px 0;
   transition: color 0.2s;
 }
 
@@ -134,7 +136,7 @@ h1 {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 1px;
+  height: 2px;
   background: var(--accent);
   transform: scaleX(0);
   transform-origin: left;
@@ -144,6 +146,10 @@ h1 {
 .nav a:hover,
 .nav a[aria-current="page"] {
   color: var(--ink);
+}
+
+.nav a[aria-current="page"] {
+  font-weight: 600;
 }
 
 .nav a:hover::after,
@@ -480,6 +486,7 @@ button:focus-visible {
   .nav {
     gap: 22px;
     margin-bottom: 36px;
+    font-size: 14px;
   }
 
   .home {
