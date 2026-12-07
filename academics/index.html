@@ -25,21 +25,21 @@
       <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
     </button>
     <main>
+      <nav class="nav mono rise" aria-label="Main">
+        <a href="/" data-scramble>Home</a>
+        <a href="/academics/" aria-current="page" data-scramble>Academics</a>
+        <a href="/writing/" data-scramble>Writing</a>
+      </nav>
       <div class="page">
-        <p class="row mono rise">
-          <a href="/" data-scramble>About</a>
-          <span class="dot">·</span>
-          <a href="/academics/" aria-current="page" data-scramble>Academics</a>
-          <span class="dot">·</span>
-          <a href="/writing/" data-scramble>Writing</a>
-        </p>
         <h1 class="rise" style="--i: 1">Academics</h1>
-          <p class="rise" style="--i: 2">Selected technical coursework at MIT.</p>
+          <p class="rise" style="--i: 2">Selected technical coursework and teaching at MIT.</p>
           <div class="rise" style="--i: 3">
+          <h2 class="big">Coursework</h2>
           <h2>Machine learning</h2>
           <dl class="courses">
-            <div><dt>6.3900</dt><dd>Introduction to Machine Learning</dd></div>
+            <div><dt>6.3900</dt><dd>Intro to Machine Learning</dd></div>
             <div><dt>6.4610</dt><dd>Natural Language Processing</dd></div>
+            <div><dt>6.7800</dt><dd>Inference and Information (Graduate)</dd></div>
             <div><dt>6.7900</dt><dd>Machine Learning (Graduate)</dd></div>
             <div><dt>6.7960</dt><dd>Deep Learning (Graduate)</dd></div>
             <div><dt>9.522</dt><dd>Statistical Reinforcement Learning (Graduate)</dd></div>
@@ -48,11 +48,11 @@
           <dl class="courses">
             <div><dt>6.1010</dt><dd>Fundamentals of Programming</dd></div>
             <div><dt>6.1060</dt><dd>Software Performance Engineering</dd></div>
-            <div><dt>6.1210</dt><dd>Introduction to Algorithms</dd></div>
+            <div><dt>6.1210</dt><dd>Intro to Algorithms</dd></div>
             <div><dt>6.1220</dt><dd>Design and Analysis of Algorithms</dd></div>
             <div><dt>6.1810</dt><dd>Operating System Engineering</dd></div>
-            <div><dt>6.1900</dt><dd>Introduction to Low-Level Programming in C and Assembly</dd></div>
-            <div><dt>6.1910</dt><dd>Computation Structures</dd></div>
+            <div><dt>6.1900</dt><dd>Intro to C and Assembly</dd></div>
+            <div><dt>6.1910</dt><dd>Computer Architecture</dd></div>
             <div><dt>6.S057</dt><dd>Verified Software Engineering</dd></div>
           </dl>
           <h2>Mathematics</h2>
@@ -61,14 +61,30 @@
             <div><dt>18.03</dt><dd>Differential Equations</dd></div>
             <div><dt>18.06</dt><dd>Linear Algebra</dd></div>
             <div><dt>18.100B</dt><dd>Real Analysis</dd></div>
+            <div><dt>18.102</dt><dd>Functional Analysis</dd></div>
             <div><dt>18.600</dt><dd>Probability and Random Variables</dd></div>
           </dl>
-          <h2>Teaching</h2>
-          <dl class="courses">
-            <div><dt>6.4610</dt><dd>Natural Language Processing, undergraduate teaching assistant (TA)</dd></div>
-            <div><dt>6.1900</dt><dd>Introduction to Low-Level Programming in C and Assembly, lab assistant (LA)</dd></div>
-          </dl>
           </div>
+
+          <section class="teach rise" style="--i: 4">
+            <h2 class="big">Teaching</h2>
+            <ul>
+              <li>
+                <span class="tag mono">TA</span>
+                <div>
+                  <h3>Natural Language Processing</h3>
+                  <p><span class="mono">6.4610</span> · Teaching assistant</p>
+                </div>
+              </li>
+              <li>
+                <span class="tag mono">LA</span>
+                <div>
+                  <h3>Intro to C and Assembly</h3>
+                  <p><span class="mono">6.1900</span> · Lab assistant</p>
+                </div>
+              </li>
+            </ul>
+          </section>
       </div>
 
       <footer class="mono">
