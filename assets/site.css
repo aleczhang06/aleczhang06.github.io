@@ -91,12 +91,61 @@ h1 {
 
 .caps {
   margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.1em;
   line-height: 1.7;
 }
 
 .bio {
-  margin: 26px 0 30px;
+  font-size: 20px;
+  margin: 24px 0 30px;
   text-wrap: pretty;
+}
+
+.wave {
+  display: inline-block;
+  transform-origin: 70% 80%;
+  animation: wave 1.8s ease-in-out 0.9s 1;
+}
+
+.bio:hover .wave {
+  animation: wave-again 1.8s ease-in-out 1;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  15%,
+  45% {
+    transform: rotate(16deg);
+  }
+  30%,
+  60% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes wave-again {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  15%,
+  45% {
+    transform: rotate(16deg);
+  }
+  30%,
+  60% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(8deg);
+  }
 }
 
 .plain a {
@@ -194,15 +243,39 @@ h1 {
   stroke-linejoin: round;
 }
 
-.label {
-  color: var(--mute);
-  font-weight: 400;
-  margin: 0 0 14px;
-}
-
 .jobs {
   grid-column: 1 / -1;
-  margin-top: 8px;
+  margin-top: 24px;
+}
+
+/* Section header: accent slash, title, then a rule that runs to the edge. */
+main h2.sect {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--sans);
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0 0 22px;
+}
+
+main h2.sect::before {
+  content: "/";
+  font-family: var(--mono);
+  font-size: 0.8em;
+  color: var(--accent);
+}
+
+main h2.sect::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  margin-left: 6px;
+  background: linear-gradient(90deg, var(--accent), var(--line) 28%);
 }
 
 .work {
@@ -211,40 +284,34 @@ h1 {
   padding: 0;
 }
 
-.work li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
-  gap: 24px;
-  padding: 22px 0 24px;
+.work > li {
+  padding: 24px 0 26px;
   border-top: 1px solid var(--line);
   transition: padding-left 0.25s, border-color 0.25s;
 }
 
-.work li:last-child {
+.work > li:first-child {
+  border-top-color: transparent;
+}
+
+.work > li:last-child {
   border-bottom: 1px solid var(--line);
 }
 
-.work li:hover {
+.work > li:hover {
   padding-left: 12px;
   border-color: var(--accent);
 }
 
-.work .when {
-  margin: 0;
-  color: var(--mute);
-  font-size: 15px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-  transition: color 0.25s;
-}
-
-.work li:hover .when {
-  color: var(--ink);
+.work .top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
 }
 
 .work h3 {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -252,14 +319,40 @@ h1 {
   transition: color 0.25s;
 }
 
-.work li:hover h3 {
+.work > li:hover h3 {
   color: var(--accent);
 }
 
-.work .role {
-  margin: 4px 0 0;
+.work .badge {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+.work .when {
+  margin: 0 0 0 auto;
+  color: var(--mute);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.work .team {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: var(--mute);
+}
+
+.work .desc {
+  margin: 12px 0 0;
+  max-width: 720px;
   font-size: 16px;
   color: var(--soft);
+  text-wrap: pretty;
 }
 
 .photo {
@@ -393,19 +486,12 @@ button:focus-visible {
   margin: 0;
 }
 
-.page h2.big {
-  font-family: var(--sans);
-  font-size: 26px;
-  letter-spacing: -0.02em;
-  text-transform: none;
-  color: var(--ink);
-  margin: 44px 0 0;
+.page h2.sect {
+  margin-top: 48px;
 }
 
 .teach {
   margin-top: 56px;
-  padding-top: 4px;
-  border-top: 1px solid var(--line);
 }
 
 .teach ul {
@@ -483,6 +569,15 @@ button:focus-visible {
     padding: 26px 20px 28px;
   }
 
+  .caps {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+
+  .bio {
+    font-size: 18px;
+  }
+
   .nav {
     gap: 22px;
     margin-bottom: 36px;
@@ -500,19 +595,25 @@ button:focus-visible {
     margin: 0;
   }
 
-  .work li {
-    grid-template-columns: 1fr;
-    gap: 8px;
-    padding: 18px 0 20px;
+  .work > li {
+    padding: 20px 0 22px;
   }
 
   .work h3 {
-    font-size: 23px;
+    font-size: 22px;
+  }
+
+  .work .when {
+    margin-left: 0;
+    flex-basis: 100%;
+    font-size: 14px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .rise {
+  .rise,
+  .wave,
+  .bio:hover .wave {
     animation: none;
   }
 
@@ -521,7 +622,7 @@ button:focus-visible {
     transition: filter 0.5s;
   }
 
-  .work li,
+  .work > li,
   .work h3,
   .teach li,
   .courses div {
